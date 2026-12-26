@@ -1,40 +1,52 @@
 <!doctype html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>맨몸근력노트</title>
-<meta name="theme-color" content="#0B6E83"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
+<meta name="theme-color" content="#FFD196" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#331711" media="(prefers-color-scheme: dark)"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
 <style>html{box-sizing:border-box}body{margin:0}[hidden]{display:none!important}</style>
 </head><body>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
-/* Layout: 카본 그라파이트 바탕에 페트롤(청록) 한 가지 포인트, 휴식은 청동색. 숫자는 좁은 고딕, 제목은 굵은 고딕. 하단 탭 4개, 운동 중에는 전체 화면. */
+/* Layout: 일출 하늘 배경(고정) 위에 흰 카드. 버튼은 연한 살구(가장 중요한 버튼·고른 항목)와 흰색. 숫자는 좁은 고딕, 제목은 굵은 고딕. */
 :root{
-  --bg:#F1F3F4; --surface:#FFFFFF; --surface2:#E8ECEE; --ink:#0F1417; --muted:#58646D; --line:#DAE0E3;
-  --accent:#0B6E83; --on-accent:#FFFFFF; --accent-soft:#DDEEF2; --bar:#9FCBD6;
-  --rest:#9C5A08; --on-rest:#FFFFFF; --rest-soft:#F5E6D0; --gold:#8A5A00; --danger:#B3261E;
-  --skin:#E9B994; --shorts:#2B3138; --hair:#352B27; --shoe:#FFFFFF; --hl:#E4572E; --mat:#C9D0D4;
-  --shadow:0 1px 2px rgba(15,20,23,.05),0 6px 18px rgba(15,20,23,.04);
-  --f-display:'Noto Sans KR',system-ui,-apple-system,sans-serif;
-  --f-body:'Noto Sans KR',system-ui,-apple-system,sans-serif;
-  --f-num:'Barlow Condensed','Noto Sans KR',sans-serif;
+    color-scheme:light;
+    --pri:#A5463A; --main:#FFCDB2; --onmain:#2A1009; --mark:#E08A66; --edge:#EDB59A; --onsky:#6E0F14;
+    --ink:#2A1009; --muted:#54271F; --surface:#FFFFFF; --surface2:#FFF6E6; --line:#EFD9BC; --danger:#760C0A; --bg:#FFD196;
+    --accent:var(--pri); --on-accent:#FFFFFF; --accent-soft:var(--surface2);
+    --sun1:#FFF6CF; --sun2:#FFE27A; --glow1:rgba(255,232,150,.95); --glow2:rgba(255,190,110,.55);
+    --sky1:#FF8FA3; --sky2:#FF9F7F; --sky3:#FFB877; --sky4:#FFD59A;
+    /* 뜻이 있는 색(운동·휴식 단계, 그래프, 동작 그림)은 예전 값을 유지 */
+    --work:#0B6E83; --on-work:#FFFFFF; --bar:#9FCBD6; --rest:#9C5A08; --on-rest:#FFFFFF;
+    --skin:#E9B994; --shorts:#2B3138; --hair:#352B27; --shoe:#FFFFFF; --hl:#E4572E; --mat:#C9D0D4;
+    --shadow:0 1px 4px rgba(120,40,10,.12);
+    --f-display:'Noto Sans KR',system-ui,-apple-system,sans-serif;
+    --f-body:'Noto Sans KR',system-ui,-apple-system,sans-serif;
+    --f-num:'Barlow Condensed','Noto Sans KR',sans-serif;
 }
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]){
-    --bg:#0A0E11; --surface:#11171B; --surface2:#192026; --ink:#E8EDF0; --muted:#8C99A3; --line:#222B32;
-    --accent:#52C4DD; --on-accent:#05171C; --accent-soft:#0E2B33; --bar:#1D5A69;
-    --rest:#E3A650; --on-rest:#1C1204; --rest-soft:#2B1E0B; --gold:#E3B341; --danger:#FF8A80; color-scheme:dark;
-    --skin:#D9A27C; --shorts:#4D5968; --hair:#8A735F; --shoe:#F3F4F6; --hl:#FF7A59; --mat:#263038; --shadow:none;
+    --pri:#FFB596; --main:#FFB596; --onmain:#2E0E08; --mark:#FFB596; --edge:#C98468; --onsky:#FFB596;
+    --ink:#FBEDE6; --muted:#E3C2B4; --surface:#2B1613; --surface2:#4A2620; --line:#6B4036; --danger:#FFB0A6; --bg:#331711;
+    --accent:var(--pri); --on-accent:#2E0E08; --accent-soft:var(--surface2);
+    --sun1:#86371A; --sun2:#7E3118; --glow1:rgba(190,84,40,.6); --glow2:rgba(130,48,40,.4);
+    --sky1:#3A1022; --sky2:#42151A; --sky3:#3E1A14; --sky4:#331711;
+    --work:#52C4DD; --on-work:#05171C; --bar:#1D5A69; --rest:#E3A650; --on-rest:#1C1204;
+    --skin:#D9A27C; --shorts:#4D5968; --hair:#8A735F; --shoe:#F3F4F6; --hl:#FF7A59; --mat:#263038; --shadow:none; color-scheme:dark;
   }
 }
 :root[data-theme="dark"]{
-  --bg:#0A0E11; --surface:#11171B; --surface2:#192026; --ink:#E8EDF0; --muted:#8C99A3; --line:#222B32;
-  --accent:#52C4DD; --on-accent:#05171C; --accent-soft:#0E2B33; --bar:#1D5A69;
-  --rest:#E3A650; --on-rest:#1C1204; --rest-soft:#2B1E0B; --gold:#E3B341; --danger:#FF8A80; color-scheme:dark;
-  --skin:#D9A27C; --shorts:#4D5968; --hair:#8A735F; --shoe:#F3F4F6; --hl:#FF7A59; --mat:#263038; --shadow:none;
+    --pri:#FFB596; --main:#FFB596; --onmain:#2E0E08; --mark:#FFB596; --edge:#C98468; --onsky:#FFB596;
+    --ink:#FBEDE6; --muted:#E3C2B4; --surface:#2B1613; --surface2:#4A2620; --line:#6B4036; --danger:#FFB0A6; --bg:#331711;
+    --accent:var(--pri); --on-accent:#2E0E08; --accent-soft:var(--surface2);
+    --sun1:#86371A; --sun2:#7E3118; --glow1:rgba(190,84,40,.6); --glow2:rgba(130,48,40,.4);
+    --sky1:#3A1022; --sky2:#42151A; --sky3:#3E1A14; --sky4:#331711;
+    --work:#52C4DD; --on-work:#05171C; --bar:#1D5A69; --rest:#E3A650; --on-rest:#1C1204;
+    --skin:#D9A27C; --shorts:#4D5968; --hair:#8A735F; --shoe:#F3F4F6; --hl:#FF7A59; --mat:#263038; --shadow:none; color-scheme:dark;
 }
 *{box-sizing:border-box}
-body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:15px;line-height:1.5;padding-inline:16px;padding-block:0;-webkit-tap-highlight-color:transparent}
+html{background:var(--bg)}
+body{background:none;color:var(--ink);font-family:var(--f-body);font-size:15px;line-height:1.5;padding-inline:16px;padding-block:0;-webkit-tap-highlight-color:transparent}
 button{font:inherit;color:inherit;cursor:pointer}
 h1,h2,h3,p,ul,ol{margin:0;padding:0}
 ul,ol{list-style:none}
@@ -69,7 +81,7 @@ button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 .fig{display:block;width:100%;height:auto}
 .fig path{fill:none;stroke-linecap:round;stroke-linejoin:round}
 .fig .skin{stroke:var(--skin)}
-.fig .shirt{stroke:var(--accent)}
+.fig .shirt{stroke:var(--work)}
 .fig .shorts{stroke:var(--shorts)}
 .fig .shoe{stroke:var(--shoe)}
 .fig .hlc{stroke:var(--hl);opacity:.62}
@@ -81,7 +93,7 @@ button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 .fig .c-eye{fill:#1b1b1f}
 .fig .mat{fill:var(--mat)}
 .fig .prop{fill:var(--line)}
-.fig .mark{fill:none;stroke:var(--accent);stroke-width:1.8}
+.fig .mark{fill:none;stroke:var(--work);stroke-width:1.8}
 .week{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
 .wd{display:flex;flex-direction:column;align-items:center;gap:6px;font-size:12px;color:var(--muted);font-weight:500}
 .wd i{display:grid;place-items:center;width:100%;max-width:40px;aspect-ratio:1;border-radius:50%;border:1.5px dashed var(--line);font-style:normal;font-family:var(--f-num);font-size:15px;color:var(--ink)}
@@ -150,7 +162,7 @@ button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 .stage{background:var(--surface2);border-radius:14px;overflow:hidden}
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .pair p{font-size:12px;color:var(--muted);text-align:center;padding-top:4px}
-.run{background:var(--bg);display:flex;flex-direction:column;--phase:var(--accent);--on-phase:var(--on-accent);padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
+.run{background:var(--bg);display:flex;flex-direction:column;--phase:var(--work);--on-phase:var(--on-work);padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
 .run.rest{--phase:var(--rest);--on-phase:var(--on-rest)}
 .run .band{background:var(--phase);color:var(--on-phase);padding:12px 16px 14px;display:flex;flex-direction:column;gap:8px}
 .run .band .row{max-width:480px;margin:0 auto;width:100%}
@@ -230,6 +242,29 @@ textarea:focus-visible{outline:3px solid var(--accent);outline-offset:1px}
 .nbox{background:var(--surface);color:var(--ink);width:100%;max-width:480px;border-radius:22px 22px 0 0;padding:22px 20px calc(18px + env(safe-area-inset-bottom,0px));max-height:82vh;overflow:auto;box-shadow:0 -8px 40px rgba(0,0,0,.25)}
 .nlist{margin:8px 0 0;padding-left:18px;list-style:disc;display:flex;flex-direction:column;gap:6px;font-size:15px;line-height:1.5}
 .vtag{display:inline-block;vertical-align:middle;margin-left:6px;padding:2px 8px;border-radius:10px;background:var(--accent-soft);color:var(--accent);font-size:12.5px;font-weight:700;letter-spacing:.02em;position:relative;top:-2px}
+/* ---------- 일출 색상 ---------- */
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;--at:76% calc(50px + env(safe-area-inset-top,0px));--r:33px;--g:200px;
+  background:radial-gradient(circle var(--r) at var(--at),var(--sun1) 0,var(--sun2) 92%,transparent 100%),
+    radial-gradient(circle var(--g) at var(--at),var(--glow1) 0,var(--glow2) 45%,transparent 100%),
+    linear-gradient(180deg,var(--sky1) 0%,var(--sky2) 30%,var(--sky3) 65%,var(--sky4) 100%)}
+@media (min-width:768px){body::before{--r:55px;--g:350px}}
+.btn,.run .btn.phase{background:var(--main);color:var(--onmain);box-shadow:inset 0 0 0 2px var(--mark)}
+.btn.ghost,.btn.soft{background:var(--surface);color:var(--pri);box-shadow:inset 0 0 0 2px var(--edge)}
+.btn.ghost{border:1.5px solid var(--edge);box-shadow:inset 0 0 0 .5px var(--edge)}
+.btn.danger{background:var(--surface);color:var(--danger);border:1.5px solid var(--danger);box-shadow:none}
+.pill,.rpe button,.stepper button{background:var(--surface);color:var(--pri);border-color:var(--edge)}
+.opt{border-color:var(--edge)}
+.pill.on,.pill.pain.on,.rpe button.on,.opt.on{background:var(--main);color:var(--onmain);border-color:var(--mark);box-shadow:inset 0 0 0 1.5px var(--mark)}
+.opt.on span:not(.av){color:var(--onmain)}
+.seg button.on{background:var(--main);color:var(--onmain);box-shadow:inset 0 0 0 3px var(--mark)}
+.tab.on{background:var(--main);color:var(--onmain);border-radius:12px;box-shadow:inset 0 0 0 3px var(--mark)}
+.sheet,.run{background:var(--surface)}
+.wd i{background:var(--surface)}
+.wd.today i{box-shadow:0 0 0 3px var(--ink)}
+.dots i{background:var(--surface)}
+.dots i.on{background:var(--onsky)}
+.steps li::before,.tag.warn{color:var(--surface)}
+.panel,.seg,.thumb,.stage{box-shadow:inset 0 0 0 1px var(--line)}
 </style>
 
 <div id="root"></div>
@@ -940,7 +975,7 @@ function chartSVG(sr,mx,met){
   });
   sr.forEach(function(o,i){
     var x=L+i*pw+(pw-bw)/2,hh=(B-TP)*o.v/mx,cur=i===sr.length-1;
-    if(o.v>0)h+='<rect x="'+x.toFixed(1)+'" y="'+(B-hh).toFixed(1)+'" width="'+bw.toFixed(1)+'" height="'+hh.toFixed(1)+'" rx="3" fill="'+(cur?'var(--accent)':'var(--bar)')+'"/><text class="cv" x="'+(x+bw/2).toFixed(1)+'" y="'+(B-hh-5).toFixed(1)+'" text-anchor="middle">'+Math.round(o.v)+'</text>';
+    if(o.v>0)h+='<rect x="'+x.toFixed(1)+'" y="'+(B-hh).toFixed(1)+'" width="'+bw.toFixed(1)+'" height="'+hh.toFixed(1)+'" rx="3" fill="'+(cur?'var(--work)':'var(--bar)')+'"/><text class="cv" x="'+(x+bw/2).toFixed(1)+'" y="'+(B-hh-5).toFixed(1)+'" text-anchor="middle">'+Math.round(o.v)+'</text>';
     h+='<text class="ct" x="'+(x+bw/2).toFixed(1)+'" y="158" text-anchor="middle">'+(o.s.getMonth()+1)+'/'+o.s.getDate()+'</text>';
   });
   h+='<text class="ct" x="'+R+'" y="172" text-anchor="end">주 시작일(월요일)</text></svg>';
@@ -959,8 +994,9 @@ function syncCard(){
 }
 
 /* ---------- 버전 · 공지사항 ---------- */
-var APP_VERSION='1.8.0';
+var APP_VERSION='1.9.0';
 var RELEASES=[
+ {v:'1.9.0',d:'2026-12-26',t:'일출 색상으로 새 단장',n:['화면 배경과 버튼이 일출 색으로 바뀌었어요. 버튼 위치와 기능은 그대로예요.','운동 기록과 루틴은 그대로 남아 있어요.']},
  {v:'1.8.0',d:'2026-11-25',t:'백업 탭과 종료 방법',n:['하단 종료 버튼이 백업 버튼으로 바뀌었어요.','앱을 열 때 백업 안내가 다시 나와요.','앱을 끝내려면 홈 화면에서 폰의 뒤로 버튼을 누르세요.']},
  {v:'1.7.2',d:'2026-11-25',t:'돌아가기·나가기',n:['종료에서 마치기를 누르면 돌아가기 또는 나가기를 고를 수 있어요.']},
  {v:'1.7.1',d:'2026-11-25',t:'바로 종료',n:['종료를 고르면 앱이 바로 닫혀요. 닫히지 않는 환경에서는 종료 안내 화면이 나와요.']},
